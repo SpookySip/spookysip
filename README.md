@@ -1,2 +1,2 @@
-<img src="./jajaja.gif" alt="vincent-price" width="100%">
+<img src="./jajaja.gif" alt="jajaja" width="100%">
 
